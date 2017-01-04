@@ -19,9 +19,8 @@ Le modèle de formation stellaire que j'ai implémenté dans EMMA interagit avec
 
 Plusieurs difficultés se sont présentée : dans un premier temps il a fallu mettre en place les méthodes de formation stellaire et d'injection d'énergie. L'injection d'énergie due au supernovae est un problème particulièrement épineux et étudié depuis au moins deux décennie sans qu'un modèle ne sortent particulièrement du lot. J'ai donc implémenter un modèle relativement simple d'injection d'énergie cinétique qui prend en compte les contraintes technique du code (AMR et MPI) et qui est capable de réguler le taux de formation stellaire.
 
-Il a ensuite été nécessaire de calibrer le modèle que ce soit au niveau du taux de conversion gas-étoile (en se basant sur la loi statistique de Schmidt-Kennicutt), ou au niveau des quantité d'énergie à retourner dans le milieu (Le modèle actuel est basé sur Starburst99)
-
- 
+Il a ensuite été nécessaire de calibrer le modèle que ce soit au niveau du taux de conversion gas-étoile (en se basant sur la loi statistique de Schmidt-Kennicutt), ou au niveau des quantité d'énergie à retourner dans le milieu (Le modèle actuel est basé sur Starburst99).
+Mon modèle est capable, après ajustement de quelques paramètres libres, de reproduire des observables comme l'histoire de formation stellaire (SFH) ou l'histoire de reionization.
 
 #influence du feedback sur la reionization
 
