@@ -24,3 +24,9 @@ Mon modèle est capable, après ajustement de quelques paramètres libres, de re
 
 #influence du feedback sur la reionization
 
+Ayant trouvé un modèle fiduciel, j'ai ensuite fait varier les paramètres gérant les supernovaes dans le but de quantifier leur impact sur l'histoire d'ionisation.
+Les supernovae ont pour objectif de diluer le gas, en cassant les surdensités dans lesquelles elles explosent.
+Cette dilution va avoir deux impacts, elles va diminuer la formation stellaire en empêchant le gas de s'effondrer sur lui même, et va donc diminuer le nombre de photon emis.
+Mais dans un second temps cette dilution va aussi permettre au photons de sortir plus facilement des galaxies hôtes. 
+
+Mon principal résultat est que les supernovaes n'influence pas l'histoire de reionisation.
