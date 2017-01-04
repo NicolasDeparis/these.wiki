@@ -7,12 +7,14 @@ La principale difficulté des simulations et de considérer l'ensemble des éche
 
 Dans le cadre de l'étude de la reionization, l'objectif est de comprendre comment l'apparition des premières sources de photons UV a permis de ionizer l'ensemble du milieu intergalactique.
 
-Les échelles sont donc très différentes puisque nous avons à considérer d'un côté la formation stellaire qui nécessite de résoudre des environnement dense de taille inférieur au parsec, et de l'autre côté de simuler des volumes suffisamment important, de l'ordre de la centaine de Méga Parsec cube, pour considérer le processus dans son ensemble.
+Les échelles sont donc très différentes puisque nous avons à considérer d'un côté la formation stellaire qui nécessite de résoudre des environnement dense de taille inférieur au parsec, et de l'autre côté de simuler des volumes suffisamment important, de l'ordre de la centaine de Méga Parsec, pour considérer le processus dans son ensemble.
 
 Pour compenser ces difficultés, des codes de simulation numérique comme EMMA on vu le jour.
 Ce type de code utilise une technique de grille adaptative (AMR) pour simuler les différentes échelles entrant en jeu, ainsi que des techniques de parallélisation (MPI, CUDA, OpenMP) pour considérer des volumes d'univers suffisamment important.
+Malgrès ces efforts, les capacités de calcul actuelles ne permettent pas d'atteindre les extrémités du spectre des échelles spatiale, et il est nécessaire de faire des compromis en simulant des volumes plus petits (quelques Mpc^3) et en considérant un modèle d'étoiles simplifié.
 
 # Modèle de formation et évolution stellaire
+
 
 #influence du feedback sur la reionization
 
