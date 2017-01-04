@@ -15,6 +15,11 @@ Malgrès ces efforts, les capacités de calcul actuelles ne permettent pas d'att
 
 # Modèle de formation et évolution stellaire
 
+Le modèle de formation stellaire que j'ai implémenté dans EMMA interagit avec l'ensemble de ses solveurs physique. Lorsque la densité de gaz devient suffisante (solveur hydrodynamique), une particule stellaire est créée (solveur non collisionnel). Lors de son temps de vie, cette particule va émettre de l'énergie lumineuse (solveur radiatif) puis à la fin de sa vie exploser en supernovae (solveur hydrodynamique).
+
+La principale difficulté a été de calibrer le modèle que ce soit au niveau du taux de conversion gas-étoile (en se basant sur la loi statistique de Schmidt-Kennicutt), ou au niveau des quantité d'énergie à retourner dans le milieu (Le modèle actuel est basé sur Starburst99)
+
+ 
 
 #influence du feedback sur la reionization
 
