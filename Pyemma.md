@@ -14,7 +14,7 @@ Pour l'utiliser, il est nécessaire de le localiser et de l'importer :
 sys.path
 import pyemma
 
-##objet Run 
+##objet Run
 
 Ensuite la première chose a fair est de générer un objet Run de la façon suivante:
 
@@ -30,7 +30,7 @@ L'objet Run va analyser le répertoire de simulation de la façon suivante:
 L'objet Param contien trois sous objet permettant la lecture des fichiers param.run, param.info et param.avg.
 Il est alors possible d'accéder aux paramètres de la facon suivante:
 
-monrun.param.info.box_size_Mpc 
+monrun.param.info.box_size_Mpc
 
 retournera un flottant représentant la taille de la simulation en cMpc
 
@@ -40,7 +40,7 @@ monrun.param.run.lmin
 
 retournera un entier représentant la taille du niveau coarse.
 
-De cette manière il est possible  de créer des scripts d'analyse qui prendront automatiquement en compte les paramètres de chaque simulations, limitant ainsi les erreurs de copier/coller. 
+De cette manière il est possible  de créer des scripts d'analyse qui prendront automatiquement en compte les paramètres de chaque simulations, limitant ainsi les erreurs de copier/coller.
 
 Le troisième fichier, param.avg permet une analyse rapide des simulations.
 Dans ce fichier est stocker des valeurs de champs réduite, représentant l'ensemble de la simulation générée a la fin de chaque pas de temps coarse.
@@ -58,7 +58,7 @@ L'objet Step va scanner le sous répertoire d'un pas de temps et extraire :
 ### Objet field
 
 C'est l'objet qui contient les routines de lecture, cet objet est créé au moment de l'instanciation de l'objet Run pour tous les champs de sorties existant dans le répertoire associé au snapshot.
-On pourra par exemple accéder aux données de la densité de gaz au snapshot 10 en utilisant : 
+On pourra par exemple accéder aux données de la densité de gaz au snapshot 10 en utilisant :
 
 run.step_00010.grid.field_d.data
 
@@ -71,13 +71,16 @@ data = h5py.File(filename, "r")['data'][:]
 retournera un array numpy contenant les données du champ stocké dans le fichier filename.
 
 Dans un but d'optimisation de la lecture, les champs Field contiennent également les informations des domaines des processeurs, Comme leurs positions dans l'espace de calcul ainsi que leurs position dans l'espace de stockage.
-C'est a dire que si par exemple un simulation a tournée sur deux processeurs, le premier contenant le domaine (0,0,0)(1,1,0.5) écrit entre 0 et N/2 et le second (0,0,0.5)(1,1,1) écrit entre N/2 et N. 
+C'est a dire que si par exemple un simulation a tournée sur deux processeurs, le premier contenant le domaine (0,0,0)(1,1,0.5) écrit entre 0 et N/2 et le second (0,0,0.5)(1,1,1) écrit entre N/2 et N.
 Et que l'on cherche à accéder aux informations d'un halo situé dans le cube (0.5,0.5,0.5)(0.75,0.75,0.75).
 On sait immédiatement que ces informations sont associées au second processeur et donc stockées entre N/2 et N.
 Nous pouvons donc nous contenter de ne lire que la moitié du fichier tout en étant sûr de mettre en mémoire les informations souhaitées.
+Cette segmentation peut significativement améliorer les performances lors d'accés a des fichiers de plusieurs Giga a travers le reseau.
 
 
-#### Objet fof
 
 
-
+#### Objet Halo
+Les objets Halo sont en réalité multiple.
+L'idée était de realiser un parser dans le but de pouvoir utiliser différents halo finder de manière transparante.
+J'ai utilise principalement hop et pfof durant ma these, et les capacités parrallele de pfof on fait que celui ci a rapidement pris le dessus.
