@@ -51,8 +51,26 @@ Des valeurs comme la SFR instantanée ou la fraction d'ionisation moyenne y sont
 
 L'objet Step va scanner le sous répertoire d'un pas de temps et extraire :
  - les informations temporelles du pas de temps : le facteur d'expansion (step.a), le redshift (step.z), et le temps en années après le big bang (step.t).
- - un objet Opticaldepth destiné a calculer l'epaisseur optique sur un certain nombre de lignes de visées. Nous y reviendrons plus tard.
+ - un objet Opticaldepth destiné a calculer l'épaisseur optique sur un certain nombre de lignes de visées. Nous y reviendrons plus tard.
  - Et les informations physiques, stockées sous forme d'objets "Field". Ces "Field" sont séparés en trois catégories: la grille AMR (Grid),  les particules (Part), et les étoiles (Stars). Ces sous catégories sont  générée a la volée, cad que si par exemple le code n'a pas généré d'étoiles, le champ step.star sera inexistant.
+ - et enfin un objet "Halo" contenant les routines lié au halo finder (hop ou fof).
+
+### Objet field
+
+C'est l'objet qui contient les routines de lecture, cet objet est créé au moment de l'instanciation de l'objet Run pour tous les champs de sorties existant dans le répertoire associé au snapshot.
+On pourra par exemple accéder aux données de la densité de gaz au snapshot 10 en utilisant : 
+
+run.step_00010.grid.field_d.data
+
+Le l'objet Field va alors vérifier que l'attribut data existe, et si tel est le cas, le retourner.
+Si l'attribut data n'existe pas, il va appeler la fonction de lecture permettant de mettre en mémoire le champ depuis la mémoire morte.
+Grace a la souplesse de HDF5 la lecture est extremement simple:
+
+data = h5py.File(filename, "r")['data'][:]
+
+retournera un array numpy contenant les données du champ stocké dans le fichier filename.
+
+
 
 
 
