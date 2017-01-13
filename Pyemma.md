@@ -44,12 +44,24 @@ De cette manière il est possible  de créer des scripts d'analyse qui prendront
 
 Le troisième fichier, param.avg permet une analyse rapide des simulations.
 Dans ce fichier est stocker des valeurs de champs réduite, représentant l'ensemble de la simulation générée a la fin de chaque pas de temps coarse.
-Des valeurs comme la SFR instantanée ou la fraction d'ionisation moyenne y sont accéssible, et tres utile dans l'analyse de simulation "a la volée".
+Des valeurs comme la SFR instantanée ou la fraction d'ionisation moyenne y sont accessible, et très utile dans l'analyse de simulation "a la volée".
 
 
 ### Objet Step
 
-### Objet fof
+L'objet Step va scanner le sous répertoire d'un pas de temps et extraire :
+ - les informations temporelles du pas de temps : le facteur d'expansion (step.a), le redshift (step.z), et le temps en années après le big bang (step.t).
+ - un objet Opticaldepth destiné a calculer l'epaisseur optique sur un certain nombre de lignes de visées. Nous y reviendrons plus tard.
+ - Et les informations physiques, stockées sous forme d'objets "Field". Ces "Field" sont séparés en trois catégories: la grille AMR (Grid),  les particules (Part), et les étoiles (Stars). Ces sous catégories sont  générée a la volée, cad que si par exemple le code n'a pas généré d'étoiles, le champ step.star sera inexistant.
+
+
+
+
+
+
+
+
+#### Objet fof
 
 
 
