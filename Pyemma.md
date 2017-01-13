@@ -70,13 +70,11 @@ data = h5py.File(filename, "r")['data'][:]
 
 retournera un array numpy contenant les données du champ stocké dans le fichier filename.
 
-
-
-
-
-
-
-
+Dans un but d'optimisation de la lecture, les champs Field contiennent également les informations des domaines des processeurs, Comme leurs positions dans l'espace de calcul ainsi que leurs position dans l'espace de stockage.
+C'est a dire que si par exemple un simulation a tournée sur deux processeurs, le premier contenant le domaine (0,0,0)(1,1,0.5) écrit entre 0 et N/2 et le second (0,0,0.5)(1,1,1) écrit entre N/2 et N. 
+Et que l'on cherche à accéder aux informations d'un halo situé dans le cube (0.5,0.5,0.5)(0.75,0.75,0.75).
+On sait immédiatement que ces informations sont associées au second processeur et donc stockées entre N/2 et N.
+Nous pouvons donc nous contenter de ne lire que la moitié du fichier tout en étant sûr de mettre en mémoire les informations souhaitées.
 
 
 #### Objet fof
