@@ -6,40 +6,60 @@ Plan
 
 ##La reionization
 ### Pourquoi étudier la réionisation
-Importance pour le missing satellite probleme
+Dernier processus impactant l'ensemble de l'univers.
+Importance pour le "missing satellite probleme"
+
 ### Quelle sont les preuves de la réionisation
 spectre de quasar
 
 ## lCDM
+ - le big bang 
+ - l'inflation
+ - la nucléosynthèse
 
-## le CMB - spectre de puissance
+## le CMB 
+ - Corps noir parfait
+ - surface de dernière diffusion
+ - spectre de puissance
+
 
 ## Le contenu de l'univers
+
+Pour simuler l'univers, on a besoin de savoir ce qu'il contient
+
 ### Energie noire
-Facteur d'expansion
+ - echelle gigaparsec
+ - Facteur d'expansion
 
 ### Matière noire
-gouverne la gravité
+ - echelle mega parsec
+ - gouverne la gravité
+
 
 ### Baryon
-La matière visible
+ - echelle kilo parsec
+ - La matière visible
 
 ### Radiation
-
+ - essentielle pour la reionization
+ - seulement E>13.6 eV
 
 # Methodes numériques
-Comment modeliser la reionization
+Comment modeliser la reionization?
 
-## AMR vs SPH
- - avantage inconvénient
+## Les différents types de codes
+ - historique
+ - avantage inconvénient AMR vs SPH
  - introduction de la grille et de la méthode AMR
-
 
 ## Energie noire
  - System d'unités supercomobiles
 
 ## Matière noire
 ### génération des conditions initiales
+ - méthode
+ - lien avec le spectre de puissance
+
 ### solveur de gravité
  - l'équation de Poisson
  - les différentes méthodes pour la résoudre
@@ -55,5 +75,19 @@ Comment modeliser la reionization
  - aton
 
 Papier EMMA
+
+# Les etoiles
+ - lien entre les différents solveurs en fonction du stade évolutif
+ - calibration energetique et Starburst99
+
+## Les supernovae
+ - Implémentation 
+ - Test numérique (Sedov)
+
+Papier Feedback
+
+
+
+
 
  
