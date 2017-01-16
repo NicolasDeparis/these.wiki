@@ -69,10 +69,23 @@ Comment modeliser la reionization?
 ## Baryon
  - système d'équations a résoudres
  - solveur hydro
+ - partie la plus intensive en calcul
  
 ## radiation 
  - système d'équations a résoudres
+ - la méthode M1
  - aton
+ - le cooling
+
+## Gestion des entrées sortie
+ - le feedback CODA
+ - grosse quantité de données 
+ - analyse a distance
+ - conception d'une organisation des données 
+ - séparation des champs
+ - structure imposé par la gestion de l'AMR
+ - utilisation de hdf5
+ - écriture parallèle 
 
 Papier EMMA
 
@@ -86,8 +99,16 @@ Papier EMMA
 
 Papier Feedback
 
+# Les cartes de reionisation
+ - papier ?
 
 
+# Analyse des simulation avec Pyemma
 
+# Visualiser la reionization
+ - viewer opengl (perso + andré)
+ - volume render with blender
+ - script oculus rift 
+ - script grid pyemma
 
  
