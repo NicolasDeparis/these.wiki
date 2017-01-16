@@ -5,12 +5,30 @@ Plan
 
 
 ##La reionization
-### Pourquoi étudier la réionisation
-Dernier processus impactant l'ensemble de l'univers.
-Importance pour le "missing satellite probleme"
 
-### Quelle sont les preuves de la réionisation
-spectre de quasar
+réionisation et non rayonnisation!
+
+### Qu'est ce que c'est?
+ - fin des âges sombres
+ - apparition des première sources de rayonnement
+
+
+### Pourquoi étudier la réionisation
+ - Dernier processus impactant l'ensemble de l'univers.
+ - Importance pour le "missing satellite problem"
+
+### Les observations 
+ - le manque d'observations
+ - la difficulté des observations
+ - Quelles sont les preuves de la réionisation?
+ - spectre de quasar
+ - polarisation du CMB
+ - ligne 21 cm
+
+### les principales question en suspend de l'étude de la réionisation
+ - quand est ce arrivé?
+ - quelles sont les sources? -> débat galaxies vs quasars
+ - outlier dans l'epaisseur optique des quasars
 
 ## lCDM
  - le big bang 
