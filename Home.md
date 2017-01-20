@@ -70,6 +70,12 @@ Comment modeliser la reionization?
  - avantage inconvénient AMR vs SPH
  - introduction de la grille et de la méthode AMR
 
+## Les machines utilisées
+ - le meso centre de l'UDS 
+ - Curie 
+ - Titan 
+ - Occigen 
+
 ## Energie noire
  - System d'unités supercomobiles
 
@@ -106,6 +112,12 @@ Comment modeliser la reionization?
  - écriture parallèle 
 
 Papier EMMA
+
+## Potentiel d'optimisation EMMA
+ - la forme des gathers/scatter
+ - optimisation matérielle -> les prochaines generation de GPU
+ - Opérations coarse sur grille non AMR.
+
 
 # Les etoiles
  - lien entre les différents solveurs en fonction du stade évolutif
