@@ -2,8 +2,6 @@ Plan
 
 # Intro
 
-
-
 ##La reionization
 
 réionisation et non rayonnisation!
@@ -11,7 +9,6 @@ réionisation et non rayonnisation!
 ### Qu'est ce que c'est?
  - fin des âges sombres
  - apparition des première sources de rayonnement
-
 
 ### Pourquoi étudier la réionisation
  - Dernier processus impactant l'ensemble de l'univers.
@@ -24,6 +21,10 @@ réionisation et non rayonnisation!
  - spectre de quasar
  - polarisation du CMB
  - ligne 21 cm
+
+ - fonction de luminosité UV
+ - Epaisseur optique lyman alpha
+ - Epaisseur optique Thomson
 
 ### les principales question en suspend de l'étude de la réionisation
  - quand est ce arrivé?
@@ -62,13 +63,19 @@ Pour simuler l'univers, on a besoin de savoir ce qu'il contient
  - essentielle pour la reionization
  - seulement E>13.6 eV
 
-# Methodes numériques
-Comment modeliser la reionization?
+## Le groupe local
+
+# Méthodes numériques
+Comment modéliser la reionization?
 
 ## Les différents types de codes
  - historique
  - avantage inconvénient AMR vs SPH
  - introduction de la grille et de la méthode AMR
+
+## Oct tree
+ - gestion du raffinement
+
 
 ## Les machines utilisées
  - le meso centre de l'UDS 
@@ -78,6 +85,7 @@ Comment modeliser la reionization?
 
 ## Energie noire
  - System d'unités supercomobiles
+ - le pas de temps
 
 ## Matière noire
 ### génération des conditions initiales
@@ -89,17 +97,29 @@ Comment modeliser la reionization?
  - les différentes méthodes pour la résoudre
  - Méthode jacobi
  - méthode multi grille
+ - le pas de temps
 
 ## Baryon
  - système d'équations a résoudres
  - solveur hydro
  - partie la plus intensive en calcul
+ - le pas de temps
  
 ## radiation 
  - système d'équations a résoudres
  - la méthode M1
  - aton
  - le cooling
+ - le pas de temps
+
+## gestion du pas de temps
+ - condition de courant
+ - cosmo
+ - part
+ - freefall
+ - hydro 
+ - radiatif
+
 
 ## Gestion des entrées sortie
  - le feedback CODA
@@ -110,6 +130,7 @@ Comment modeliser la reionization?
  - structure imposé par la gestion de l'AMR
  - utilisation de hdf5
  - écriture parallèle 
+
 
 Papier EMMA
 
@@ -129,7 +150,7 @@ Papier EMMA
 
 Papier Feedback
 
-# Les cartes de reionisation
+# Les cartes de réionisation
  - papier ?
 
 
