@@ -111,6 +111,7 @@ Comment modéliser la reionization?
  - aton
  - le cooling
  - le pas de temps
+ - la mise en place du multi longueur d'onde
 
 ## gestion du pas de temps
  - condition de courant
