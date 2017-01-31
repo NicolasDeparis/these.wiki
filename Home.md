@@ -91,6 +91,7 @@ Comment modéliser la reionization?
 ### génération des conditions initiales
  - méthode
  - lien avec le spectre de puissance
+### approximation de zeldovich
 
 ### solveur de gravité
  - l'équation de Poisson
