@@ -73,9 +73,11 @@ Comment modéliser la reionization?
  - avantage inconvénient AMR vs SPH
  - introduction de la grille et de la méthode AMR
 
-## Oct tree
+## Gestion de la grille 
+ - Oct tree
  - gestion du raffinement
  - courbe de hilbert
+ - cell linked list
 
 ## Les machines utilisées
  - le meso centre de l'UDS 
