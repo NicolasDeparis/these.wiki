@@ -17,6 +17,7 @@ réionisation et non rayonnisation!
 ### Les observations 
  - le manque d'observations
  - la difficulté des observations
+ - les futures observations
  - Quelles sont les preuves de la réionisation?
  - spectre de quasar
  - polarisation du CMB
