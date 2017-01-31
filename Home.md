@@ -75,7 +75,7 @@ Comment modéliser la reionization?
 
 ## Oct tree
  - gestion du raffinement
-
+ - courbe de hilbert
 
 ## Les machines utilisées
  - le meso centre de l'UDS 
