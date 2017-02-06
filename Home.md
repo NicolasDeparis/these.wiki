@@ -153,6 +153,8 @@ Papier EMMA
  - lien entre les différents solveurs en fonction du stade évolutif
  - calibration energetique et Starburst99
 
+## le problème de la masse des étoiles
+
 ## Les supernovae
  - Implémentation 
  - Test numérique (Sedov)
