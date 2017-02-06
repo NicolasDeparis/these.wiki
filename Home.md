@@ -93,7 +93,11 @@ Comment modéliser la reionization?
 ## Matière noire
 ### génération des conditions initiales
  - méthode
+ - gaussian random noise
+ - theorie des perturbation
  - lien avec le spectre de puissance
+ - MUSIC et GRAPHIC
+
 ### approximation de zeldovich
 
 ### solveur de gravité
