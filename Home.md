@@ -8,8 +8,9 @@ citation : une civilisation sans la science c'est aussi absurde qu'un poisson sa
 - migration vers les villes (50% de la population mondiale depuis pas longtemps)
 - déconnexion de la terre a cause du béton
 - déconnexion du ciel a cause des éclairages publique
+- bilan plutot pessimiste
 
-Conclusion sur la nécessité d'étudier l'astrophysique 
+étudier l'astrophysique est essentiel pour que l'Homme reste humble et considère sa place dans l'univers pour ne pas courir a sa perte.
 
 Citation de l'astronaute qui aimerai amener plus de politicien dans l'espace pour qu'ils se rendent compte de l'absurdité de certaine décisions.
 
@@ -63,15 +64,18 @@ Pour simuler l'univers, on a besoin de savoir ce qu'il contient
  - essentielle pour la reionization
  - seulement E>13.6 eV
 
+### bilan
+ plot en camembert avec les différents constituants
+
 ##Observation -> la reionization 
  - le manque d'observations
  - la difficulté des observations
  - les futures observations
  - Quelles sont les preuves de la réionisation?
+
  - spectre de quasar
  - polarisation du CMB
  - ligne 21 cm
-
  - fonction de luminosité UV
  - Epaisseur optique lyman alpha
  - Epaisseur optique Thomson
