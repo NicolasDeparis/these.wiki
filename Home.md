@@ -2,15 +2,16 @@ Plan
 
 # Preface
 
-citation : une civilisation sans la science c'est aussi absurde qu'un Poisson sans bicyclette - P. Desproges
+citation : une civilisation sans la science c'est aussi absurde qu'un poisson sans bicyclette - P. Desproges
 
 - la révolution industrielle
 - migration vers les villes (50% de la population mondiale depuis pas longtemps)
 - déconnexion de la terre a cause du béton
 - déconnexion du ciel a cause des éclairages publique
+
 Conclusion sur la nécessité d'étudier l'astrophysique 
 
-Citation de l'astronaute qui aimerai amener plus de politicien dans l'espace pour qu'ils se rendent compte.
+Citation de l'astronaute qui aimerai amener plus de politicien dans l'espace pour qu'ils se rendent compte de l'absurdité de certaine décisions.
 
 # Intro
 
@@ -21,19 +22,44 @@ Citation de l'astronaute qui aimerai amener plus de politicien dans l'espace pou
 
 lien avec la méthode scientifique de manière générale. observation, modélisation et test de la théorie or en astro on ne peut pas tester directement donc on simule.
 
-
-
-## observation -> le CMB
- - Corps noir parfait
- - surface de dernière diffusion
- - spectre de puissance
+## observation -> Hubble
+ - découverte des galaxies
+ - découverte de l'expansion de l'univers
 
 ## théorie - lCDM
  - le big bang 
  - l'inflation
  - la nucléosynthèse
+ - le CMB
+ - la reionization
 
+## observation -> le CMB
+ - Penzias et Willson
+ - Corps noir parfait
+ - surface de dernière diffusion
+ - spectre de puissance
 
+## Théorie -> le CMB et le contenu de l'univers
+
+Pour simuler l'univers, on a besoin de savoir ce qu'il contient
+
+### Energie noire
+ - echelle gigaparsec
+ - Facteur d'expansion
+
+### Matière noire
+ - echelle mega parsec
+ - gouverne la gravité
+
+### Baryon
+ - echelle kilo parsec
+ - interagit avec la radiation
+ - La matière visible
+
+### Radiation
+ - quasiment notre seul source d'information sur l'univers (plus vrai depuis les ondes gravitationnelles)
+ - essentielle pour la reionization
+ - seulement E>13.6 eV
 
 ##Observation -> la reionization 
  - le manque d'observations
@@ -67,26 +93,6 @@ réionisation et non rayonnisation!
  - outlier dans l'epaisseur optique des quasars
 
 
-## Le contenu de l'univers
-
-Pour simuler l'univers, on a besoin de savoir ce qu'il contient
-
-### Energie noire
- - echelle gigaparsec
- - Facteur d'expansion
-
-### Matière noire
- - echelle mega parsec
- - gouverne la gravité
-
-
-### Baryon
- - echelle kilo parsec
- - La matière visible
-
-### Radiation
- - essentielle pour la reionization
- - seulement E>13.6 eV
 
 ## Le groupe local
 
@@ -101,8 +107,11 @@ Comment modéliser la reionization?
 ## Gestion de la grille 
  - Oct tree
  - gestion du raffinement
- - courbe de hilbert
  - cell linked list
+
+## Materiel et paralellisme
+ - MPI et courbe de hilbert
+ - CUDA et GPU
 
 ## Les machines utilisées
  - le meso centre de l'UDS 
@@ -111,7 +120,7 @@ Comment modéliser la reionization?
  - Occigen 
 
 ## Energie noire
- - System d'unités supercomobiles
+ - Systeme d'unités supercomobiles
  - le pas de temps
 
 ## Matière noire
@@ -169,12 +178,16 @@ Papier EMMA
 
 ## Potentiel d'optimisation EMMA
  - la forme des gathers/scatter
- - optimisation matérielle -> les prochaines generation de GPU
+ - optimisation matérielle -> les prochaines générations de GPU
  - Opérations coarse sur grille non AMR.
-
+ - reformatage de l'arbre et découplage de la physique
 
 # Les etoiles
  - lien entre les différents solveurs en fonction du stade évolutif
+
+## La formation stellaire
+
+## La vie radiative
  - calibration energetique et Starburst99
 
 ## le problème de la masse des étoiles
