@@ -50,9 +50,11 @@ Pour simuler l'univers, on a besoin de savoir ce qu'il contient
 ### Matière noire
  - echelle mega parsec
  - gouverne la gravité
+ - non collisionnelle
 
 ### Baryon
  - echelle kilo parsec
+ - collisionnelle
  - interagit avec la radiation
  - La matière visible
 
@@ -90,13 +92,18 @@ réionisation et non rayonnisation!
 ### les principales question en suspend de l'étude de la réionisation
  - quand est ce arrivé?
  - quelles sont les sources? -> débat galaxies vs quasars
- - outlier dans l'epaisseur optique des quasars
+ - outlier dans l'épaisseur optique des quasars
 
 
 
-## Le groupe local
+## Le groupe local ? 
 
 # Méthodes numériques
+
+Les echelles de temps sont radicalement opposées entre la cosmo qui considère les temps les plus long de l'univers et les progrès informatiques qui vont a une vitesse exponentielle.
+il faut considérer les simulations comme éphémère.
+ 
+
 Comment modéliser la reionization?
 
 ## Les différents types de codes
@@ -105,19 +112,10 @@ Comment modéliser la reionization?
  - introduction de la grille et de la méthode AMR
 
 ## Gestion de la grille 
+(nécessaire d'être positionné ici car la structure en arbre conditionne plusieur choix par la suite)
  - Oct tree
  - gestion du raffinement
  - cell linked list
-
-## Materiel et paralellisme
- - MPI et courbe de hilbert
- - CUDA et GPU
-
-## Les machines utilisées
- - le meso centre de l'UDS 
- - Curie 
- - Titan 
- - Occigen 
 
 ## Energie noire
  - Systeme d'unités supercomobiles
@@ -145,7 +143,10 @@ Comment modéliser la reionization?
  - solveur hydro
  - partie la plus intensive en calcul
  - le pas de temps
- 
+
+## La chimie
+ - gestion du refroidissement
+
 ## radiation 
  - système d'équations a résoudres
  - la méthode M1
@@ -162,6 +163,16 @@ Comment modéliser la reionization?
  - hydro 
  - radiatif
 
+## Materiel et paralellisme
+ - l'evolution du matériel 
+ - MPI et courbe de hilbert
+ - CUDA et GPU
+
+## Les machines utilisées
+ - le meso centre de l'UDS 
+ - Curie 
+ - Titan 
+ - Occigen 
 
 ## Gestion des entrées sortie
  - le feedback CODA
@@ -173,7 +184,6 @@ Comment modéliser la reionization?
  - utilisation de hdf5
  - écriture parallèle 
 
-
 Papier EMMA
 
 ## Potentiel d'optimisation EMMA
@@ -182,15 +192,23 @@ Papier EMMA
  - Opérations coarse sur grille non AMR.
  - reformatage de l'arbre et découplage de la physique
 
+
+
 # Les etoiles
  - lien entre les différents solveurs en fonction du stade évolutif
 
 ## La formation stellaire
+ - loi de schmidt-kennicut
+ - tirage aléatoire
 
 ## La vie radiative
+ - injection d'énergie dans le solveur radiatif, ok mais combien?
  - calibration energetique et Starburst99
 
-## le problème de la masse des étoiles
+### le problème de la masse des étoiles
+ - le paramètre de masse des étoiles change la reionization 
+ - effet numérique
+ - le rayonemment est piègé dans les cellules
 
 ## Les supernovae
  - Implémentation 
