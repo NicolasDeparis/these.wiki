@@ -1,20 +1,41 @@
 Plan
 
+# Preface
+
+citation : une civilisation sans la science c'est aussi absurde qu'un Poisson sans bicyclette - P. Desproges
+
+- la révolution industrielle
+- migration vers les villes (50% de la population mondiale depuis pas longtemps)
+- déconnexion de la terre a cause du béton
+- déconnexion du ciel a cause des éclairages publique
+Conclusion sur la nécessité d'étudier l'astrophysique 
+
+Citation de l'astronaute qui aimerai amener plus de politicien dans l'espace pour qu'ils se rendent compte.
+
 # Intro
 
-##La reionization
+## les 3 piliers de l'astrophysique
+ - observation
+ - théorie
+ - simulation
 
-réionisation et non rayonnisation!
+lien avec la méthode scientifique de manière générale. observation, modélisation et test de la théorie or en astro on ne peut pas tester directement donc on simule.
 
-### Qu'est ce que c'est?
- - fin des âges sombres
- - apparition des première sources de rayonnement
 
-### Pourquoi étudier la réionisation
- - Dernier processus impactant l'ensemble de l'univers.
- - Importance pour le "missing satellite problem"
 
-### Les observations 
+## observation -> le CMB
+ - Corps noir parfait
+ - surface de dernière diffusion
+ - spectre de puissance
+
+## théorie - lCDM
+ - le big bang 
+ - l'inflation
+ - la nucléosynthèse
+
+
+
+##Observation -> la reionization 
  - le manque d'observations
  - la difficulté des observations
  - les futures observations
@@ -27,20 +48,23 @@ réionisation et non rayonnisation!
  - Epaisseur optique lyman alpha
  - Epaisseur optique Thomson
 
+##théorie -> La reionization
+
+réionisation et non rayonnisation!
+
+### Qu'est ce que c'est?
+ - fin des âges sombres
+ - apparition des première sources de rayonnement
+
+### Pourquoi étudier la réionisation
+ - Dernier processus impactant l'ensemble de l'univers.
+ - Importance pour le "missing satellite problem"
+
+
 ### les principales question en suspend de l'étude de la réionisation
  - quand est ce arrivé?
  - quelles sont les sources? -> débat galaxies vs quasars
  - outlier dans l'epaisseur optique des quasars
-
-## lCDM
- - le big bang 
- - l'inflation
- - la nucléosynthèse
-
-## le CMB 
- - Corps noir parfait
- - surface de dernière diffusion
- - spectre de puissance
 
 
 ## Le contenu de l'univers
