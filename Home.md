@@ -134,10 +134,13 @@ Comment modéliser la reionization?
 ### génération des conditions initiales
  - méthode
  - gaussian random noise
- - théorie des perturbation linéaire -> approximation de zeldovich
+ - théorie des perturbation linéaire
  - lien avec le spectre de puissance
  - MUSIC et GRAPHIC
 
+### théorie des perturbation linéaire 
+ - approximation de zeldovich
+ - perte de linéarité a un certain moment -> nécessité des simulation numériques
 
 
 ### solveur de gravité
