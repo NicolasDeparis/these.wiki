@@ -116,6 +116,8 @@ il faut considérer les simulations comme éphémère.
 Comment modéliser la reionization?
 
 ## Les différents types de codes
+( introduction au différentes représentations (particules/grille) nécessaire pour la suite )
+
  - historique
  - avantage inconvénient AMR vs SPH
  - introduction de la grille et de la méthode AMR
@@ -137,6 +139,7 @@ Comment modéliser la reionization?
  - théorie des perturbation linéaire
  - lien avec le spectre de puissance
  - MUSIC et GRAPHIC
+ - limite la résolution min et max (min en masse et max en espace)
 
 ### théorie des perturbation linéaire 
  - approximation de zeldovich
