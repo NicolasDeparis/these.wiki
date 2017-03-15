@@ -21,6 +21,8 @@ Citation de l'astronaute qui aimerai amener plus de politicien dans l'espace pou
  - théorie
  - simulation
 
+l'observation et la théorie sont les plus ancien piliers, les hommes ont toujours regardé le ciel, et ont toujours essayé de comprendre ce qu'ils observaient. La simulation est beaucoup plus récente et dépend grandement de la technologie.
+
 lien avec la méthode scientifique de manière générale. observation, modélisation et test de la théorie or en astro on ne peut pas tester directement donc on simule.
 
 ## observation -> Hubble
@@ -42,7 +44,10 @@ lien avec la méthode scientifique de manière générale. observation, modélis
 
 ## Théorie -> le CMB et le contenu de l'univers
 
-Pour simuler l'univers, on a besoin de savoir ce qu'il contient
+Pour simuler l'univers, on a besoin de savoir ce qu'il contient.
+A partir du spectre de puissance, on peut déterminer les différentes composantes de l'univers (paramètres cosmologique).
+
+univers infini, homogène, isotrope
 
 ### Energie noire
  - echelle gigaparsec
@@ -122,18 +127,18 @@ Comment modéliser la reionization?
  - cell linked list
 
 ## Energie noire
- - Systeme d'unités supercomobiles
+ - Système d'unités supercomobiles
  - le pas de temps
 
 ## Matière noire
 ### génération des conditions initiales
  - méthode
  - gaussian random noise
- - theorie des perturbation
+ - théorie des perturbation linéaire -> approximation de zeldovich
  - lien avec le spectre de puissance
  - MUSIC et GRAPHIC
 
-### approximation de zeldovich
+
 
 ### solveur de gravité
  - l'équation de Poisson
@@ -167,18 +172,19 @@ Comment modéliser la reionization?
  - hydro 
  - radiatif
 
-## Materiel et paralellisme
- - l'evolution du matériel 
+## Matériel et parallélisme
+
+ - l'évolution du matériel 
  - MPI et courbe de hilbert
  - CUDA et GPU
 
-## Les machines utilisées
+### Les machines utilisées
  - le meso centre de l'UDS 
  - Curie 
  - Titan 
  - Occigen 
 
-## Gestion des entrées sortie
+### Gestion des entrées sortie
  - le feedback CODA
  - grosse quantité de données 
  - analyse a distance
