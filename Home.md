@@ -29,6 +29,9 @@ lien avec la méthode scientifique de manière générale. observation, modélis
  - découverte des galaxies
  - découverte de l'expansion de l'univers
 
+## observation -> courbe de rotation des galaxies
+ - introduction de la matière noire
+
 ## théorie - lCDM
  - le big bang 
  - l'inflation
